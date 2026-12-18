@@ -33,6 +33,8 @@ with SharedMemoryVectorPool(instances=16, cls=Counter, num_workers=4, step=0.5) 
   shapes, dtypes) shared buffers the first time it is called; later calls only send a short message.
 - Workers exit when the pool is closed (`with`, `close()`) or when the manager process dies.
 
+Originally created for running CPU based MCP controllers for [gaitnet](https://github.com/opsullivan85/gaitnet/tree/gaitnet-3.0).
+
 ## Development
 
 ```bash
